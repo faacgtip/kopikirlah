@@ -8,7 +8,7 @@
         <div class="hero-grid">
             <div>
                 <span class="hero-tag"><i class="fas fa-leaf"></i> Kopi Murni Agroindustri Nusantara</span>
-                <h1 class="hero-title">A slower moment.<br>A better cup.</h1>
+                <h1 class="hero-title">One Pause.<br>One Cup Of Coffee.</h1>
                 <p class="hero-desc">
                     Nikmati kopi pilihan langsung dari kebun agroindustri Indonesia. Setiap kemasan memiliki transparansi skor cupping, grade mutu terstandar, ketertelusuran batch panen, dan basis data kopi Nusantara.
                 </p>
@@ -44,7 +44,7 @@
                     <i class="fas fa-boxes-stacked"></i>
                 </div>
                 <div>
-                    <h4 style="font-size:1.05rem; margin-bottom:4px; color:var(--primary);">Manajemen Batch &amp; Stok FIFO</h4>
+                    <h4 style="font-size:1.05rem; margin-bottom:4px; color:var(--primary);">Manajemen Batch &amp; Stok</h4>
                     <p style="font-size:0.86rem; color:var(--medium-brown);">Alokasi otomatis dari stok tertua ({{ number_format($totalStokKg, 1) }} kg tersedia) untuk menjamin kesegaran sangrai.</p>
                 </div>
             </div>
@@ -119,6 +119,10 @@
                     <div style="font-size:0.78rem; color:var(--slate);">Siap Alokasi FIFO</div>
                 </div>
             </div>
+        </div>
+
+        <div style="margin-top: 32px;">
+            @include('partials.indonesia-map', ['regions' => $allRegions])
         </div>
     </div>
 </section>

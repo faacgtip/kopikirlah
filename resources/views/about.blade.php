@@ -6,7 +6,7 @@
     <div style="text-align:center; margin-bottom: 40px;">
         <img src="{{ asset('assets/images/logo.png') }}" alt="Logo KopiKirLah" style="height:90px; width:90px; border-radius:50%; border:3px solid var(--primary); margin-bottom:16px;">
         <h1 style="font-family:var(--font-serif); font-size:2.5rem; color:var(--primary); margin-bottom:8px;">
-            KopiKirLah Agroindustri
+            KopiKirLah
         </h1>
         <p style="color:var(--slate); font-size:1.05rem; max-width:640px; margin:0 auto;">
             Sistem E-Commerce Kopi Agroindustri dengan Manajemen Batch, Grading Mutu Otomatis, Analisis Penjualan, dan Integrasi Dataset Kopi Indonesia.
@@ -68,7 +68,7 @@
 
     <!-- TIM PENGEMBANG -->
     <div class="summary-card" style="text-align:center; padding:36px 24px; margin-bottom:40px;">
-        <span style="font-size:0.85rem; font-weight:700; color:var(--slate); text-transform:uppercase;">Pengembang Aplikasi</span>
+        <span style="font-size:0.85rem; font-weight:700; color:var(--slate); text-transform:uppercase;">Pengembang WEB</span>
         <h2 style="font-family:var(--font-serif); font-size:2rem; color:var(--primary); margin:6px 0 16px;">
             Kelompok 1 — Informatika UNEJ 2026
         </h2>
@@ -78,22 +78,22 @@
 
         <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:20px;">
             <div style="background:var(--cream-lighter); border:1.5px solid var(--cream); border-radius:var(--radius-md); padding:24px 16px;">
-                <div style="width:60px; height:60px; border-radius:50%; background:var(--primary); color:#FFF; display:flex; align-items:center; justify-content:center; margin:0 auto 12px; font-weight:800; font-size:1.2rem;">YAZ</div>
+                <div style="width:60px; height:60px; border-radius:50%; background:var(--primary); color:#FFF; display:flex; align-items:center; justify-content:center; margin:0 auto 12px; font-weight:800; font-size:1.2rem;">Waa</div>
                 <h4 style="color:var(--primary); font-size:1rem; margin-bottom:4px;">Youhana Aulia Zahwa</h4>
                 <div style="font-size:0.82rem; font-weight:700; color:var(--slate);">NIM: 252410103002</div>
-                <p style="font-size:0.78rem; color:var(--medium-brown); margin-top:8px;">UI/UX Design &amp; Frontend Layout</p>
+                <p style="font-size:0.78rem; color:var(--medium-brown); margin-top:8px;">Data Analysis &amp; Database Logic</p>
             </div>
             <div style="background:var(--cream-lighter); border:1.5px solid var(--cream); border-radius:var(--radius-md); padding:24px 16px;">
-                <div style="width:60px; height:60px; border-radius:50%; background:var(--primary); color:#FFF; display:flex; align-items:center; justify-content:center; margin:0 auto 12px; font-weight:800; font-size:1.2rem;">RMP</div>
+                <div style="width:60px; height:60px; border-radius:50%; background:var(--primary); color:#FFF; display:flex; align-items:center; justify-content:center; margin:0 auto 12px; font-weight:800; font-size:1.2rem;">Rex</div>
                 <h4 style="color:var(--primary); font-size:1rem; margin-bottom:4px;">Rismay Viantika Martha Putri</h4>
                 <div style="font-size:0.82rem; font-weight:700; color:var(--slate);">NIM: 252410103006</div>
-                <p style="font-size:0.78rem; color:var(--medium-brown); margin-top:8px;">Business Flow &amp; Data Testing</p>
+                <p style="font-size:0.78rem; color:var(--medium-brown); margin-top:8px;">Frontend Layout &amp; Fullstack Web &amp; UI/UX Design</p>
             </div>
             <div style="background:var(--cream-lighter); border:1.5px solid var(--cream); border-radius:var(--radius-md); padding:24px 16px;">
-                <div style="width:60px; height:60px; border-radius:50%; background:var(--primary); color:#FFF; display:flex; align-items:center; justify-content:center; margin:0 auto 12px; font-weight:800; font-size:1.2rem;">UN</div>
+                <div style="width:60px; height:60px; border-radius:50%; background:var(--primary); color:#FFF; display:flex; align-items:center; justify-content:center; margin:0 auto 12px; font-weight:800; font-size:1.2rem;">Faa</div>
                 <h4 style="color:var(--primary); font-size:1rem; margin-bottom:4px;">Ulfatun Ni’mah</h4>
                 <div style="font-size:0.82rem; font-weight:700; color:var(--slate);">NIM: 252410103009</div>
-                <p style="font-size:0.78rem; color:var(--medium-brown); margin-top:8px;">Fullstack Web &amp; Database Logic</p>
+                <p style="font-size:0.78rem; color:var(--medium-brown); margin-top:8px;">Business Flow &amp; Data Testing</p>
             </div>
         </div>
     </div>

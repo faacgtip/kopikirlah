@@ -126,7 +126,7 @@
                     <h3 style="color:#FFF; font-family:var(--font-serif); font-size:1.35rem;">KopiKirLah</h3>
                 </div>
                 <p style="font-size:0.86rem; color:var(--cream); line-height:1.6;">
-                    Sistem pemesanan &amp; penjualan kopi agroindustri terintegrasi dengan pengelolaan batch hasil panen, grading mutu cupping, stok FIFO, analisis laba-rugi, dan basis data Kopi Nusantara.
+                    Sistem pemesanan &amp; penjualan kopi agroindustri terintegrasi dengan pengelolaan batch hasil panen, grading mutu cupping, stok, analisis laba-rugi, dan basis data Kopi Nusantara.
                 </p>
             </div>
             <div>
@@ -150,7 +150,7 @@
                 </ul>
             </div>
             <div>
-                <h4 class="footer-title">Kelompok 1 PWeb</h4>
+                <h4 class="footer-title">Kelompok 1 Pemrograman Fungsional</h4>
                 <p style="font-size:0.84rem; color:var(--cream); margin-bottom:8px;">
                     Informatika Universitas Jember 2026
                 </p>

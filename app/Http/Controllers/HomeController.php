@@ -24,13 +24,15 @@ class HomeController extends Controller
         $totalStokKg = (float) Batch::sum('remaining_kg');
         $totalRegions = CoffeeRegion::count();
         $totalGIs = CoffeeGeographicalIndication::count();
+        $allRegions = CoffeeRegion::orderBy('region_number')->get();
 
         return view('home', compact(
             'featuredProducts',
             'totalBatch',
             'totalStokKg',
             'totalRegions',
-            'totalGIs'
+            'totalGIs',
+            'allRegions'
         ));
     }
 

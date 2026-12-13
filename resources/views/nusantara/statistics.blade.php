@@ -1,4 +1,4 @@
-@extends('layouts.app')
+﻿@extends('layouts.app')
 @section('title', 'Statistik Kopi Indonesia')
 
 @section('content')
@@ -39,7 +39,7 @@
         <div class="stat-card" style="border-left-color:#B8860B;">
             <div class="stat-label">Tahun Pendaftaran IG</div>
             <div class="stat-val" style="color:#B8860B;">
-                {{ $giByYear->min('registration_year') }}–{{ $giByYear->max('registration_year') }}
+                {{ $giByYear->min('registration_year') }}â€“{{ $giByYear->max('registration_year') }}
             </div>
             <div style="font-size:0.78rem; color:var(--slate); margin-top:4px;">Rentang tahun tercatat</div>
         </div>
@@ -107,38 +107,6 @@
             </div>
         </div>
 
-        <!-- Peta Skematik Nusantara (SVG Kawasan Geografis Indonesia dari Barat ke Timur) -->
-        <div style="background:linear-gradient(180deg, #EEF4F8 0%, #F7FAF9 100%); border:1.5px solid var(--cream); border-radius:var(--radius-md); padding:18px; margin-bottom:20px; overflow-x:auto;">
-            <svg viewBox="0 0 1000 310" style="width:100%; min-width:700px; height:auto;" xmlns="http://www.w3.org/2000/svg">
-                <text x="20" y="26" fill="#5A493B" font-size="13" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">
-                    Peta Skematik Sebaran Kawasan Kopi Indonesia (Berdasarkan 6 Kawasan Dataset)
-                </text>
-                @php
-                    $kawasanCoords = [
-                        'Sumatera' => ['x' => 30, 'y' => 55, 'w' => 170, 'h' => 150, 'path' => 'M45,70 L105,60 L180,155 L155,195 L90,145 L38,95 Z'],
-                        'Jawa' => ['x' => 195, 'y' => 195, 'w' => 195, 'h' => 80, 'path' => 'M205,218 L375,222 L385,248 L200,242 Z'],
-                        'Kalimantan' => ['x' => 270, 'y' => 55, 'w' => 190, 'h' => 140, 'path' => 'M290,72 L420,68 L445,125 L395,180 L295,172 L278,120 Z'],
-                        'Bali & Nusa Tenggara' => ['x' => 400, 'y' => 205, 'w' => 210, 'h' => 85, 'path' => 'M410,235 L590,232 L598,255 L408,256 Z'],
-                        'Sulawesi' => ['x' => 485, 'y' => 55, 'w' => 185, 'h' => 145, 'path' => 'M510,75 L620,65 L615,98 L565,112 L605,155 L572,185 L525,165 L525,115 Z'],
-                        'Papua' => ['x' => 700, 'y' => 65, 'w' => 260, 'h' => 165, 'path' => 'M715,92 L815,82 L940,125 L945,200 L860,210 L765,165 L715,125 Z'],
-                    ];
-                @endphp
-                @foreach ($kawasanCoords as $kwName => $cfg)
-                    @php
-                        $kwRegions = $regionsByKawasan->get($kwName, collect());
-                        $kwCount = $kwRegions->count();
-                        $kwGiCount = $kwRegions->sum('geographical_indications_count');
-                        $fill = $kwCount >= 5 ? '#5A493B' : ($kwCount >= 3 ? '#776352' : '#9C8877');
-                    @endphp
-                    <a href="{{ route('nusantara.regions', ['kawasan' => $kwName]) }}">
-                        <path d="{{ $cfg['path'] }}" fill="{{ $fill }}" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="2.5" style="cursor:pointer; transition:0.2s;" />
-                        <rect x="{{ $cfg['x'] + 10 }}" y="{{ $cfg['y'] + 10 }}" width="{{ min(185, $cfg['w']) }}" height="44" rx="8" fill="#FFFFFF" fill-opacity="0.94" stroke="#C8BDB1" />
-                        <text x="{{ $cfg['x'] + 20 }}" y="{{ $cfg['y'] + 28 }}" fill="#5A493B" font-size="11.5" font-weight="800" font-family="Plus Jakarta Sans, sans-serif">{{ $kwName }}</text>
-                        <text x="{{ $cfg['x'] + 20 }}" y="{{ $cfg['y'] + 44 }}" fill="#60544D" font-size="10.5" font-weight="600" font-family="Plus Jakarta Sans, sans-serif">{{ $kwCount }} Daerah &bull; {{ $kwGiCount }} IG tertaut</text>
-                    </a>
-                @endforeach
-            </svg>
-        </div>
 
         <!-- TABEL MATRIKS PROVINSI -->
         <div style="overflow-x:auto;">
