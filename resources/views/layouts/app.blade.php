@@ -13,6 +13,7 @@
     <title>@yield('title', 'Beranda') — KopiKirLah Agroindustri</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="{{ asset('assets/css/style.css') }}">
+    @vite(['resources/js/app.js'])
     @stack('styles')
 </head>
 <body>

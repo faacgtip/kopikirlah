@@ -110,6 +110,7 @@
                                     <input type="text" id="coupon_input" name="coupon_code" value="{{ $couponCode }}" class="form-control" placeholder="KOPI10">
                                     <button type="button" onclick="document.getElementById('coupon-hidden').value = document.getElementById('coupon_input').value; document.getElementById('coupon-form').submit();" class="btn btn-secondary btn-sm" style="flex-shrink:0;">Pakai</button>
                                 </div>
+                                <div id="coupon-scala-feedback" style="display:none; font-size:0.78rem; font-weight:600; margin-top:6px;"></div>
                             </div>
                         </div>
                     </form>
@@ -144,31 +145,51 @@
                         Ringkasan Pesanan
                     </h3>
 
+                    @php
+                        $cartScalaPayload = [
+                            'items' => collect($cart)->map(fn ($it, $pId) => [
+                                'product_id' => (int) $pId,
+                                'name' => $it['name'],
+                                'price' => (int) $it['price'],
+                                'qty' => (int) $it['qty'],
+                                'weight' => (int) $it['weight'],
+                            ])->values()->all(),
+                            'coupons' => $availableCoupons->map(fn ($c) => [
+                                'code' => $c->code,
+                                'type' => $c->type,
+                                'value' => (float) $c->value,
+                                'min_purchase' => (int) $c->min_purchase,
+                                'description' => $c->description,
+                            ])->values()->all(),
+                            'shipping_zone' => $shippingZone,
+                            'shipping_rates' => \App\Services\CoffeeAgroService::SHIPPING_RATES,
+                        ];
+                    @endphp
+                    <script id="cart-scala-data" type="application/json">@json($cartScalaPayload)</script>
+
                     <div class="summary-row">
                         <span>Subtotal</span>
-                        <span>{{ \App\Services\CoffeeAgroService::formatRupiah($subtotal) }}</span>
+                        <span id="summary-subtotal">{{ \App\Services\CoffeeAgroService::formatRupiah($subtotal) }}</span>
                     </div>
 
-                    @if ($discountAmount > 0)
-                        <div class="summary-row" style="color:#27AE60; font-weight:600;">
-                            <span>Diskon ({{ $couponCode }})</span>
-                            <span>- {{ \App\Services\CoffeeAgroService::formatRupiah($discountAmount) }}</span>
-                        </div>
-                    @endif
+                    <div class="summary-row" id="summary-discount-row" style="color:#27AE60; font-weight:600; display:{{ $discountAmount > 0 ? 'flex' : 'none' }};">
+                        <span id="summary-discount-label">Diskon ({{ $couponCode }})</span>
+                        <span id="summary-discount-val">- {{ \App\Services\CoffeeAgroService::formatRupiah($discountAmount) }}</span>
+                    </div>
 
                     <div class="summary-row">
-                        <span>Ongkir ({{ $totalWeightGram / 1000 }} kg - {{ $shippingZone }})</span>
-                        <span>{{ \App\Services\CoffeeAgroService::formatRupiah($shippingCost) }}</span>
+                        <span id="summary-shipping-label">Ongkir ({{ $totalWeightGram / 1000 }} kg - {{ $shippingZone }})</span>
+                        <span id="summary-shipping-val">{{ \App\Services\CoffeeAgroService::formatRupiah($shippingCost) }}</span>
                     </div>
 
                     <div class="summary-row">
                         <span>Pajak PPN 11%</span>
-                        <span>{{ \App\Services\CoffeeAgroService::formatRupiah($taxAmount) }}</span>
+                        <span id="summary-tax-val">{{ \App\Services\CoffeeAgroService::formatRupiah($taxAmount) }}</span>
                     </div>
 
                     <div class="summary-row total">
                         <span>TOTAL</span>
-                        <span>{{ \App\Services\CoffeeAgroService::formatRupiah($grandTotal) }}</span>
+                        <span id="summary-grand-total">{{ \App\Services\CoffeeAgroService::formatRupiah($grandTotal) }}</span>
                     </div>
 
                     <div style="margin: 20px 0 16px; padding: 12px; background:var(--cream-light); border-radius:var(--radius-sm); font-size:0.86rem; color:var(--medium-brown);">

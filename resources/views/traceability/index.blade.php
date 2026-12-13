@@ -109,6 +109,59 @@
             </div>
         </div>
 
+        <!-- SIMULATOR QC CUPPING SCAA (SCALA.JS) -->
+        <div class="summary-card" id="cupping-scala-simulator" style="margin-bottom:24px;">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; border-bottom:1.5px solid var(--cream-light); padding-bottom:10px; margin-bottom:16px;">
+                <div>
+                    <h3 style="font-size:1.15rem; color:var(--primary);">
+                        <i class="fas fa-sliders-h"></i> Simulator Evaluasi Mutu Cupping (Scala.js)
+                    </h3>
+                    <p style="font-size:0.82rem; color:var(--slate);">Uji perhitungan skor cupping &amp; klasifikasi grade SCAA secara real-time menggunakan fungsi murni Scala.js.</p>
+                </div>
+                <span id="sim-grade-badge" class="badge-grade grade-{{ $batch->grade }}" style="position:static;">{{ $batch->grade }}</span>
+            </div>
+
+            <div id="sim-error-box" class="alert-box alert-error" style="display:none; margin-bottom:14px;"></div>
+
+            <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(135px, 1fr)); gap:12px; margin-bottom:16px;">
+                <div>
+                    <label style="font-size:0.8rem; font-weight:600; display:block; margin-bottom:4px;">Aroma (0-10)</label>
+                    <input type="number" step="0.1" min="0" max="10" id="sim-aroma" value="{{ $batch->cupping_aroma }}" class="form-control">
+                </div>
+                <div>
+                    <label style="font-size:0.8rem; font-weight:600; display:block; margin-bottom:4px;">Flavor (0-10)</label>
+                    <input type="number" step="0.1" min="0" max="10" id="sim-flavor" value="{{ $batch->cupping_flavor }}" class="form-control">
+                </div>
+                <div>
+                    <label style="font-size:0.8rem; font-weight:600; display:block; margin-bottom:4px;">Aftertaste (0-10)</label>
+                    <input type="number" step="0.1" min="0" max="10" id="sim-aftertaste" value="{{ $batch->cupping_aftertaste }}" class="form-control">
+                </div>
+                <div>
+                    <label style="font-size:0.8rem; font-weight:600; display:block; margin-bottom:4px;">Acidity (0-10)</label>
+                    <input type="number" step="0.1" min="0" max="10" id="sim-acidity" value="{{ $batch->cupping_acidity }}" class="form-control">
+                </div>
+                <div>
+                    <label style="font-size:0.8rem; font-weight:600; display:block; margin-bottom:4px;">Body (0-10)</label>
+                    <input type="number" step="0.1" min="0" max="10" id="sim-body" value="{{ $batch->cupping_body }}" class="form-control">
+                </div>
+                <div>
+                    <label style="font-size:0.8rem; font-weight:600; display:block; margin-bottom:4px;">Balance (0-10)</label>
+                    <input type="number" step="0.1" min="0" max="10" id="sim-balance" value="{{ $batch->cupping_balance }}" class="form-control">
+                </div>
+            </div>
+
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; padding:12px 16px; background:var(--cream-lighter); border-radius:var(--radius-sm); border:1px solid var(--cream);">
+                <div>
+                    <span style="font-size:0.82rem; color:var(--slate);">Total Skor Simulasi:</span>
+                    <strong id="sim-total-score" style="font-size:1.35rem; color:var(--primary); margin-left:6px;">{{ $batch->cupping_score }}</strong>
+                    <span id="sim-standard-note" style="font-size:0.82rem; color:var(--medium-brown); margin-left:8px;"></span>
+                </div>
+                <div style="font-size:0.84rem; color:var(--primary-dark);">
+                    Atribut Terkuat: <strong id="sim-strongest-attr">-</strong>
+                </div>
+            </div>
+        </div>
+
         <div class="table-card">
             <h3 style="font-size:1.15rem; color:var(--primary); margin-bottom:16px;">
                 <i class="fas fa-boxes-packing"></i> Riwayat Distribusi Pesanan (FIFO)

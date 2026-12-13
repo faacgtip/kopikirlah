@@ -3,17 +3,14 @@
     "private": true,
     "type": "module",
     "scripts": {
-        "build": "vite build",
-        "dev": "vite"
+        "build:scala": "powershell -ExecutionPolicy Bypass -File scalajs/sbt-d.ps1 fastLinkJS",
+        "build:scala:prod": "powershell -ExecutionPolicy Bypass -File scalajs/sbt-d.ps1 fullLinkJS",
+        "build": "npm run build:scala:prod && vite build",
+        "dev": "npm run build:scala && vite"
     },
     "devDependencies": {
-        "@tailwindcss/vite": "^4.0.0",
-        "concurrently": "^10.0.3",
-        "laravel-vite-plugin": "^3.1",
-        "tailwindcss": "^4.0.0",
-        "vite": "^8.0.0"
-    },
-    "optionalDependencies": {
-        "@laravel/multiplex": "^0.4.1"
+        "concurrently": "^8.2.2",
+        "laravel-vite-plugin": "^1.0.5",
+        "vite": "^5.4.11"
     }
 }
