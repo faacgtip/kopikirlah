@@ -1,7 +1,7 @@
 <div class="product-card">
     <a href="{{ route('catalog.show', $product) }}" class="card-img-wrap" style="display:block;">
         <span class="badge-grade grade-{{ $product->grade }}">{{ $product->grade }}</span>
-        <img src="{{ asset($product->image) }}" alt="{{ $product->name }}" class="card-img" onerror="this.src='{{ asset('assets/images/products/product-oolong.png') }}'">
+        <img src="{{ asset($product->image) }}" alt="{{ $product->name }}" class="card-img" onerror="this.src='{{ asset('assets/images/products/kopikirlah-product-mockup.jpg') }}'">
     </a>
     <div class="card-body">
         <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:4px;">

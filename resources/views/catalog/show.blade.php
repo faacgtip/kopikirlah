@@ -12,7 +12,7 @@
         <div class="two-col-grid" style="align-items:center; gap:32px;">
             <div style="background:var(--cream-light); border-radius:var(--radius-md); overflow:hidden; position:relative; min-height:320px; display:flex; align-items:center; justify-content:center;">
                 <span class="badge-grade grade-{{ $product->grade }}" style="font-size:0.85rem; padding:6px 14px;">{{ $product->grade }}</span>
-                <img src="{{ asset($product->image) }}" alt="{{ $product->name }}" style="width:100%; max-height:380px; object-fit:cover;" onerror="this.src='{{ asset('assets/images/products/product-oolong.png') }}'">
+                <img src="{{ asset($product->image) }}" alt="{{ $product->name }}" style="width:100%; max-height:380px; object-fit:cover;" onerror="this.src='{{ asset('assets/images/products/kopikirlah-product-mockup.jpg') }}'">
             </div>
 
             <div>

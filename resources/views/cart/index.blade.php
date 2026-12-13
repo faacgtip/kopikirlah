@@ -35,7 +35,7 @@
                                 <tr>
                                     <td>
                                         <div style="display:flex; align-items:center; gap:12px;">
-                                            <img src="{{ asset($item['image']) }}" alt="{{ $item['name'] }}" style="width:50px; height:50px; border-radius:var(--radius-sm); object-fit:cover;" onerror="this.src='{{ asset('assets/images/products/product-oolong.png') }}'">
+                                            <img src="{{ asset($item['image']) }}" alt="{{ $item['name'] }}" style="width:50px; height:50px; border-radius:var(--radius-sm); object-fit:cover;" onerror="this.src='{{ asset('assets/images/products/kopikirlah-product-mockup.jpg') }}'">
                                             <div>
                                                 <strong style="color:var(--primary); font-size:0.95rem;">{{ $item['name'] }}</strong>
                                                 <div style="font-size:0.78rem; color:var(--slate);">Grade: {{ $item['grade'] }} &bull; {{ $item['weight'] }}g</div>
