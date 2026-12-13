@@ -76,9 +76,9 @@ a:hover {
 
 .container {
     width: 100%;
-    max-width: 1200px;
+    max-width: 1280px;
     margin: 0 auto;
-    padding: 0 20px;
+    padding: 0 24px;
 }
 
 /* NAVBAR */
@@ -95,13 +95,17 @@ a:hover {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    height: 76px;
+    min-height: 76px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    gap: 16px;
 }
 
 .brand-logo-wrap {
     display: flex;
     align-items: center;
     gap: 12px;
+    flex-shrink: 0;
 }
 
 .nav-brand-img {
@@ -123,19 +127,22 @@ a:hover {
 .nav-menu {
     display: flex;
     align-items: center;
-    gap: 8px;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 4px;
     list-style: none;
 }
 
 .nav-item-link {
-    padding: 8px 16px;
+    padding: 7px 12px;
     border-radius: var(--radius-full);
     font-weight: 600;
-    font-size: 0.92rem;
+    font-size: 0.86rem;
     color: var(--medium-brown);
     display: inline-flex;
     align-items: center;
     gap: 6px;
+    white-space: nowrap;
 }
 .nav-item-link:hover, .nav-item-link.active {
     background-color: var(--cream-light);
@@ -145,7 +152,8 @@ a:hover {
 .nav-actions {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 10px;
+    flex-shrink: 0;
 }
 
 .role-badge-pill {
@@ -161,6 +169,7 @@ a:hover {
     background: var(--cream-light);
     color: var(--primary);
     transition: 0.2s ease;
+    white-space: nowrap;
 }
 .role-badge-pill:hover {
     background: var(--primary);
@@ -178,6 +187,7 @@ a:hover {
     display: inline-flex;
     align-items: center;
     gap: 8px;
+    white-space: nowrap;
 }
 .cart-btn-pill:hover {
     background: var(--primary-dark);
@@ -196,14 +206,14 @@ a:hover {
 .hero-section {
     background: linear-gradient(135deg, var(--primary) 0%, var(--medium-brown) 100%);
     color: var(--white);
-    padding: 60px 0;
+    padding: 72px 0;
     position: relative;
     overflow: hidden;
 }
 .hero-grid {
     display: grid;
     grid-template-columns: 1.2fr 0.8fr;
-    gap: 40px;
+    gap: 48px;
     align-items: center;
 }
 .hero-tag {
@@ -234,7 +244,9 @@ a:hover {
     text-align: center;
 }
 .hero-cup-img {
-    max-height: 320px;
+    max-height: 360px;
+    width: auto;
+    max-width: 100%;
     filter: drop-shadow(0 15px 30px rgba(0,0,0,0.3));
     border-radius: var(--radius-lg);
 }

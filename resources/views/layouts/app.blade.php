@@ -44,7 +44,7 @@
             @endif
         </ul>
 
-        <div class="nav-actions" style="flex-wrap:wrap;">
+        <div class="nav-actions">
             @auth
                 @if ($user->isAdmin() && ! $isAdminArea)
                     <a href="{{ route('admin.dashboard') }}" class="role-badge-pill" title="Buka Panel Admin">
