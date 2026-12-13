@@ -19,7 +19,7 @@
                 </div>
             </div>
             <div class="hero-img-wrap">
-                <img src="{{ asset('assets/images/products/hero-cup.jpg') }}" alt="Kopi Kirlah Cup" class="hero-cup-img" onerror="this.src='{{ asset('assets/images/products/product-oolong.png') }}'">
+                <img src="{{ asset('assets/images/products/hero-cup.jpg') }}" alt="Kopi Kirlah Cup" class="hero-cup-img" onerror="this.src='{{ asset('assets/images/products/kopikirlah-product-mockup.jpg') }}'">
             </div>
         </div>
     </div>

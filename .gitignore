@@ -12,6 +12,11 @@
 /.phpunit.cache
 /.vscode
 /.zed
+/.metals
+/scalajs/target
+/scalajs/project/target
+/scalajs/project/project
+/resources/js/scala
 /auth.json
 /node_modules
 /public/build
