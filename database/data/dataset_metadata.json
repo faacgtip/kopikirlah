@@ -1,0 +1,54 @@
+[
+  {
+    "key": "Tujuan",
+    "value": "Kompilasi awal untuk penelitian: nama kopi, jenis/spesies, daerah asal/panen, dan provinsi."
+  },
+  {
+    "key": "Sumber utama",
+    "value": "Barisan Kopi Indonesia – Atlas Daerah Kopi / Single Origin."
+  },
+  {
+    "key": "URL sumber",
+    "value": "https://www.barisankopiindonesia.com/single-origin.html"
+  },
+  {
+    "key": "Tanggal akses",
+    "value": "8 Desember 2026"
+  },
+  {
+    "key": "Isi lembar 1",
+    "value": "25 daerah kopi kurasi atlas. Data wilayah mengikuti deskripsi yang ditampilkan pada situs."
+  },
+  {
+    "key": "Isi lembar 2",
+    "value": "44 entri produk Indikasi Geografis kopi yang tercantum pada direktori situs, termasuk IDG, spesies, wilayah, provinsi, dan tahun."
+  },
+  {
+    "key": "Penting – status data",
+    "value": "Ini adalah kompilasi/transkripsi dari halaman web, bukan file dataset resmi yang diterbitkan untuk diunduh oleh situs."
+  },
+  {
+    "key": "Penting – perbedaan lembar",
+    "value": "Lembar 25 Daerah Kopi berisi kawasan/daerah asal; lembar 44 Indikasi Geografis berisi produk dengan pendaftaran IG. Satu kawasan dapat memiliki lebih dari satu entri IG atau nama produk yang berbeda."
+  },
+  {
+    "key": "Penting – spesies",
+    "value": "Pada katalog atlas, Minahasa hanya diberi label 'Kopi'; situs menyebut contoh Robusta di Koya tetapi tidak memastikan seluruh kawasan. Karena itu kolom jenis tidak dipaksakan menjadi Arabika/Robusta."
+  },
+  {
+    "key": "Penting – istilah Excelsa",
+    "value": "Situs mencantumkan 'Kopi Excelsa Wonosalam Jombang' dengan spesies/label Liberika pada direktori. Nilai tersebut ditranskripsikan sesuai tampilan sumber dan perlu diverifikasi ke PDKI/DJKI sebelum analisis ilmiah."
+  },
+  {
+    "key": "Batasan",
+    "value": "Kolom karakteristik/rasa hanya diisi jika ada catatan eksplisit di katalog. Jangan menganggap catatan rasa berlaku untuk semua panen atau seluruh kopi dari daerah tersebut."
+  },
+  {
+    "key": "Saran penggunaan",
+    "value": "Untuk penelitian, verifikasi kembali nama produk, spesies, wilayah, nomor IDG, dan tahun pada Pangkalan Data Kekayaan Intelektual (PDKI/DJKI) serta sumber statistik Ditjen Perkebunan."
+  },
+  {
+    "key": "Sumber yang disebut situs",
+    "value": "Pangkalan Data Kekayaan Intelektual (PDKI) DJKI Kemenkumham RI dan Statistik Perkebunan Ditjen Perkebunan Kementan RI."
+  }
+]

@@ -1,0 +1,227 @@
+[
+  {
+    "region_number": 1,
+    "kawasan": "Sumatera",
+    "name": "Gayo",
+    "coffee_type": "Arabika",
+    "harvest_area": "Dataran Tinggi Gayo; Aceh Tengah, Bener Meriah, Gayo Lues",
+    "province": "Aceh",
+    "notes": "Kenali nama bibit dan hasil uji beberapa contoh kopi."
+  },
+  {
+    "region_number": 2,
+    "kawasan": "Sumatera",
+    "name": "Mandailing",
+    "coffee_type": "Arabika",
+    "harvest_area": "Mandailing Natal",
+    "province": "Sumatera Utara",
+    "notes": "Contoh rasa rempah dan tekstur terasa penuh dari catatan Kementan."
+  },
+  {
+    "region_number": 3,
+    "kawasan": "Sumatera",
+    "name": "Lintong",
+    "coffee_type": "Arabika",
+    "harvest_area": "Humbang Hasundutan",
+    "province": "Sumatera Utara",
+    "notes": "Biji pernah dijelaskan dengan cara olah saat masih lembap."
+  },
+  {
+    "region_number": 4,
+    "kawasan": "Sumatera",
+    "name": "Solok",
+    "coffee_type": "Arabika",
+    "harvest_area": "Dataran tinggi Kabupaten Solok",
+    "province": "Sumatera Barat",
+    "notes": "Contoh rasa rempah dan karamel pada kopi yang pernah diuji."
+  },
+  {
+    "region_number": 5,
+    "kawasan": "Sumatera",
+    "name": "Kerinci",
+    "coffee_type": "Arabika",
+    "harvest_area": "Kayu Aro dan dataran tinggi Kerinci",
+    "province": "Jambi",
+    "notes": "Beberapa cara mengolah buah dapat menghasilkan rasa berbeda."
+  },
+  {
+    "region_number": 6,
+    "kawasan": "Sumatera",
+    "name": "Tungkal Jambi",
+    "coffee_type": "Liberika",
+    "harvest_area": "Tanjung Jabung Barat; penunjuk Betara",
+    "province": "Jambi",
+    "notes": "Buah lebih besar dan ada kesan nangka pada kopi yang diuji."
+  },
+  {
+    "region_number": 7,
+    "kawasan": "Sumatera",
+    "name": "Rangsang Meranti",
+    "coffee_type": "Liberika",
+    "harvest_area": "Pulau Rangsang, Kabupaten Kepulauan Meranti",
+    "province": "Riau",
+    "notes": "Kopi lahan gambut pasang-surut; memiliki sertifikat IG pertama untuk liberika di Indonesia menurut atlas."
+  },
+  {
+    "region_number": 8,
+    "kawasan": "Sumatera",
+    "name": "Semendo",
+    "coffee_type": "Robusta",
+    "harvest_area": "Semende, Kabupaten Muara Enim",
+    "province": "Sumatera Selatan",
+    "notes": "Contoh rasa cokelat, karamel, dan gula merah pada kopi bubuk."
+  },
+  {
+    "region_number": 9,
+    "kawasan": "Sumatera",
+    "name": "Lampung",
+    "coffee_type": "Robusta",
+    "harvest_area": "Lampung Barat, Tanggamus, dan Way Kanan",
+    "province": "Lampung",
+    "notes": "Hasil uji menunjukkan cara mengolah buah dapat mengubah rasa."
+  },
+  {
+    "region_number": 10,
+    "kawasan": "Jawa",
+    "name": "Puntang",
+    "coffee_type": "Arabika",
+    "harvest_area": "Sekitar Gunung Puntang, Bandung",
+    "province": "Jawa Barat",
+    "notes": "Catatan perjalanan buah kopi dari kebun sampai biji siap sangrai."
+  },
+  {
+    "region_number": 11,
+    "kawasan": "Jawa",
+    "name": "Preanger",
+    "coffee_type": "Arabika",
+    "harvest_area": "Priangan; contoh penunjuk Pangalengan",
+    "province": "Jawa Barat",
+    "notes": "Contoh aroma bunga, buah, kacang, dan cokelat dari Priangan."
+  },
+  {
+    "region_number": 12,
+    "kawasan": "Jawa",
+    "name": "Temanggung",
+    "coffee_type": "Arabika & Robusta",
+    "harvest_area": "Kabupaten Temanggung",
+    "province": "Jawa Tengah",
+    "notes": "Wilayah ini menanam Arabika dan Robusta; penyangraian juga memengaruhi rasa."
+  },
+  {
+    "region_number": 13,
+    "kawasan": "Jawa",
+    "name": "Ijen",
+    "coffee_type": "Arabika",
+    "harvest_area": "Kawasan Ijen–Raung",
+    "province": "Jawa Timur",
+    "notes": "Contoh rasa asam yang jelas dan pahit yang rendah."
+  },
+  {
+    "region_number": 14,
+    "kawasan": "Jawa",
+    "name": "Dampit",
+    "coffee_type": "Robusta",
+    "harvest_area": "Dampit, Kabupaten Malang",
+    "province": "Jawa Timur",
+    "notes": "Cara menyeduh dapat mengubah rasa yang ditemukan pencicip."
+  },
+  {
+    "region_number": 15,
+    "kawasan": "Jawa",
+    "name": "Wonosalam",
+    "coffee_type": "Liberika",
+    "harvest_area": "Lereng Gunung Anjasmoro, Kecamatan Wonosalam, Kabupaten Jombang",
+    "province": "Jawa Timur",
+    "notes": "Varietas berdaun besar; catatan rasa buah segar, cokelat, dan aroma herba."
+  },
+  {
+    "region_number": 16,
+    "kawasan": "Kalimantan",
+    "name": "Kayong Utara",
+    "coffee_type": "Liberika",
+    "harvest_area": "Seponti dan Podorukun, Kabupaten Kayong Utara",
+    "province": "Kalimantan Barat",
+    "notes": "Kopi khas lahan gambut pesisir barat Kalimantan; aroma buah tropis dan rempah."
+  },
+  {
+    "region_number": 17,
+    "kawasan": "Bali & Nusa Tenggara",
+    "name": "Kintamani",
+    "coffee_type": "Arabika",
+    "harvest_area": "Kintamani, Kabupaten Bangli",
+    "province": "Bali",
+    "notes": "Pada kopi yang diuji muncul kesan segar seperti jeruk."
+  },
+  {
+    "region_number": 18,
+    "kawasan": "Bali & Nusa Tenggara",
+    "name": "Bajawa",
+    "coffee_type": "Arabika",
+    "harvest_area": "Bajawa, Kabupaten Ngada",
+    "province": "Nusa Tenggara Timur",
+    "notes": "Contoh kopi terasa cukup penuh di mulut dan tidak terlalu pahit."
+  },
+  {
+    "region_number": 19,
+    "kawasan": "Bali & Nusa Tenggara",
+    "name": "Manggarai",
+    "coffee_type": "Arabika",
+    "harvest_area": "Kawasan Manggarai, Flores bagian barat",
+    "province": "Nusa Tenggara Timur",
+    "notes": "Contoh kesan bunga dan rempah pada kopi yang diuji di Flores."
+  },
+  {
+    "region_number": 20,
+    "kawasan": "Sulawesi",
+    "name": "Toraja",
+    "coffee_type": "Arabika",
+    "harvest_area": "Tana Toraja dan Toraja Utara",
+    "province": "Sulawesi Selatan",
+    "notes": "Contoh kesan cokelat, rempah, jeruk, dan bunga pada kopi yang diuji."
+  },
+  {
+    "region_number": 21,
+    "kawasan": "Sulawesi",
+    "name": "Enrekang",
+    "coffee_type": "Arabika",
+    "harvest_area": "Kalosi dan kawasan Kabupaten Enrekang",
+    "province": "Sulawesi Selatan",
+    "notes": "Contoh kesan bunga, buah, cokelat, dan karamel."
+  },
+  {
+    "region_number": 22,
+    "kawasan": "Sulawesi",
+    "name": "Malino",
+    "coffee_type": "Arabika",
+    "harvest_area": "Malino dan sekitarnya, Kabupaten Gowa",
+    "province": "Sulawesi Selatan",
+    "notes": "Seorang penjual menggambarkan kopinya manis dan mirip teh."
+  },
+  {
+    "region_number": 23,
+    "kawasan": "Sulawesi",
+    "name": "Bantaeng",
+    "coffee_type": "Arabika",
+    "harvest_area": "Kabupaten Bantaeng",
+    "province": "Sulawesi Selatan",
+    "notes": "Contoh kesan gula aren, asam, dan rasa cukup penuh di mulut."
+  },
+  {
+    "region_number": 24,
+    "kawasan": "Sulawesi",
+    "name": "Minahasa",
+    "coffee_type": "Kopi (spesies belum dirinci untuk seluruh kawasan)",
+    "harvest_area": "Kawasan Minahasa; terdapat contoh Robusta di Koya",
+    "province": "Sulawesi Utara",
+    "notes": "Atlas menyebut contoh Robusta di Koya, tetapi jenis seluruh kawasan belum dipastikan."
+  },
+  {
+    "region_number": 25,
+    "kawasan": "Papua",
+    "name": "Papua (Baliem–Wamena)",
+    "coffee_type": "Arabika",
+    "harvest_area": "Contoh wilayah: Baliem–Wamena, Jayawijaya",
+    "province": "Papua Pegunungan",
+    "notes": "Contoh rasa asam ringan serta kesan karamel dan rempah."
+  }
+]
