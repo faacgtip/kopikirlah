@@ -94,15 +94,15 @@
         </div>
     </div>
 
-    <!-- VISUALISASI PETA / KLASTER KAWASAN & PROVINSI INDONESIA (TANPA KOORDINAT BUATAN) -->
+    <!-- TABEL SEBARAN KLASTER KAWASAN & PROVINSI INDONESIA  -->
     <div class="summary-card" style="margin-bottom:28px;">
         <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:16px;">
             <div>
                 <h3 style="font-size:1.2rem; color:var(--primary);">
-                    <i class="fas fa-globe-asia"></i> Peta Sebaran Kopi Nusantara per Kawasan &amp; Provinsi
+                    <i class="fas fa-globe-asia"></i> Tabel Sebaran Kopi Nusantara per Kawasan &amp; Provinsi
                 </h3>
                 <p style="font-size:0.84rem; color:var(--slate);">
-                    Visualisasi interaktif berdasarkan pengelompokan kawasan &amp; provinsi nyata dari database. Klik kawasan atau provinsi untuk menelusuri data.
+                    Pengelompokan kawasan &amp; provinsi nyata dari dataset. Klik kawasan atau provinsi untuk menelusuri data.
                 </p>
             </div>
         </div>
