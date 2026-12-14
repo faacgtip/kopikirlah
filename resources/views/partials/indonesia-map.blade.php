@@ -167,13 +167,13 @@
                             <path d="M609.55,330.9 L608.91,332.08 L607.76,331.75 L608.07,330.61 L608.66,329.94 L610.21,328.97 L611.79,328.8 L612.76,329.14 L613.06,329.52 L610.6,329.9 L609.55,330.9Z"></path>
                         </g>
                         <g class="island-labels" aria-hidden="true" fill="#776352" font-size="11" font-weight="700" font-family="Plus Jakarta Sans, sans-serif" letter-spacing="1.2">
-                            <text x="105" y="262">SUMATERA</text>
-                            <text x="350" y="60">KALIMANTAN</text>
-                            <text x="330" y="390">JAWA</text>
-                            <text x="540" y="352">NUSA TENGGARA</text>
-                            <text x="570" y="130">SULAWESI</text>
-                            <text x="732" y="270">MALUKU</text>
-                            <text x="845" y="142">PAPUA</text>
+                            <text x="115" y="246">SUMATERA</text>
+                            <text x="412" y="162">KALIMANTAN</text>
+                            <text x="332" y="348">JAWA</text>
+                            <text x="528" y="376">NUSA TENGGARA</text>
+                            <text x="536" y="118">SULAWESI</text>
+                            <text x="716" y="264">MALUKU</text>
+                            <text x="855" y="162">PAPUA</text>
                         </g>
 
                         @php

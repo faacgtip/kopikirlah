@@ -60,8 +60,8 @@
                             <span style="color:#C0392B; font-weight:700;"><i class="fas fa-times-circle"></i> Pesanan Dibatalkan</span>
                         @else
                             <div style="display:flex; justify-content:space-between; font-size:0.82rem; font-weight:600; color:var(--medium-brown); flex-wrap:wrap; gap:6px;">
-                                <span style="{{ in_array($ord->status, ['Baru','Dibayar','Dikemas','Dikirim','Selesai']) ? 'color:#27AE60; font-weight:800;' : '' }}"><i class="fas fa-check-circle"></i> 1. Baru (QRIS)</span> &rarr;
-                                <span style="{{ in_array($ord->status, ['Dibayar','Dikemas','Dikirim','Selesai']) ? 'color:#27AE60; font-weight:800;' : '' }}"><i class="fas fa-check-circle"></i> 2. Dibayar</span> &rarr;
+                                <span style="{{ in_array($ord->status, ['Baru','Dibayar','Dikemas','Dikirim','Selesai']) ? 'color:#27AE60; font-weight:800;' : '' }}"><i class="fas fa-check-circle"></i> 1. Dibayar</span> &rarr;
+                                <span style="{{ in_array($ord->status, ['Dibayar','Dikemas','Dikirim','Selesai']) ? 'color:#27AE60; font-weight:800;' : '' }}"><i class="fas fa-check-circle"></i> 2. Diproses</span> &rarr;
                                 <span style="{{ in_array($ord->status, ['Dikemas','Dikirim','Selesai']) ? 'color:#27AE60; font-weight:800;' : '' }}"><i class="fas fa-box"></i> 3. Dikemas</span> &rarr;
                                 <span style="{{ in_array($ord->status, ['Dikirim','Selesai']) ? 'color:#27AE60; font-weight:800;' : '' }}"><i class="fas fa-truck"></i> 4. Dikirim</span> &rarr;
                                 <span style="{{ $ord->status === 'Selesai' ? 'color:#27AE60; font-weight:800;' : '' }}"><i class="fas fa-flag-checkered"></i> 5. Selesai</span>
