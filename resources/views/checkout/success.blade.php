@@ -75,7 +75,7 @@
             <i class="fas fa-seedling"></i> Ketertelusuran Batch Hasil Panen (Traceability)
         </h3>
         <p style="font-size:0.86rem; color:var(--medium-brown); margin-bottom:16px;">
-            Pesanan Anda secara otomatis dialokasikan dari stok batch panen tertua (prinsip FIFO agroindustri) untuk menjamin kesegaran sangrai:
+            Pesanan Anda secara otomatis dialokasikan dari stok batch panen menjamin kesegaran sangrai:
         </p>
 
         <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap:14px;">

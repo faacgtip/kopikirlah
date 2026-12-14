@@ -194,7 +194,7 @@
 
                     <div style="margin: 20px 0 16px; padding: 12px; background:var(--cream-light); border-radius:var(--radius-sm); font-size:0.86rem; color:var(--medium-brown);">
                         <i class="fas fa-check-circle" style="color:#27AE60;"></i> Validasi stok database: <strong>Aktif</strong><br>
-                        <i class="fas fa-boxes-stacked" style="color:var(--primary);"></i> Alokasi batch: <strong>FIFO Terjamin</strong>
+                        <i class="fas fa-boxes-stacked" style="color:var(--primary);"></i> Alokasi batch: <strong>Terjamin</strong>
                     </div>
 
                     <button type="submit" form="checkout-form" class="btn btn-primary btn-block" style="padding:14px; font-size:1rem;">

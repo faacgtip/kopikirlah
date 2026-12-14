@@ -39,7 +39,7 @@
         <div class="stat-card" style="border-left-color:#B8860B;">
             <div class="stat-label">Tahun Pendaftaran IG</div>
             <div class="stat-val" style="color:#B8860B;">
-                {{ $giByYear->min('registration_year') }}â€“{{ $giByYear->max('registration_year') }}
+                {{ $giByYear->min('registration_year') }}&ndash;{{ $giByYear->max('registration_year') }}
             </div>
             <div style="font-size:0.78rem; color:var(--slate); margin-top:4px;">Rentang tahun tercatat</div>
         </div>
