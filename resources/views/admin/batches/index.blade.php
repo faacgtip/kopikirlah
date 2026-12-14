@@ -8,7 +8,7 @@
             <h1 style="font-family:var(--font-serif); font-size:2.2rem; color:var(--primary);">
                 <i class="fas fa-boxes-stacked"></i> Batch Hasil Panen &amp; Pascapanen
             </h1>
-            <p style="color:var(--slate); font-size:0.92rem;">Kelola penerimaan biji hijau (green bean), grading mutu otomatis, roasting, dan pemantauan stok FIFO.</p>
+            <p style="color:var(--slate); font-size:0.92rem;">Kelola penerimaan biji hijau (green bean), grading mutu otomatis, roasting, dan pemantauan stok.</p>
         </div>
         <a href="{{ route('admin.products.index') }}" class="btn btn-outline btn-sm"><i class="fas fa-box-open"></i> Kelola Produk</a>
     </div>

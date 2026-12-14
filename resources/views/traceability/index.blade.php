@@ -114,7 +114,7 @@
             <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; border-bottom:1.5px solid var(--cream-light); padding-bottom:10px; margin-bottom:16px;">
                 <div>
                     <h3 style="font-size:1.15rem; color:var(--primary);">
-                        <i class="fas fa-sliders-h"></i> Simulator Evaluasi Mutu Cupping (Scala.js)
+                        <i class="fas fa-sliders-h"></i> Simulator Evaluasi Mutu Cupping
                     </h3>
                     <p style="font-size:0.82rem; color:var(--slate);">Uji perhitungan skor cupping &amp; klasifikasi grade SCAA secara real-time menggunakan fungsi murni Scala.js.</p>
                 </div>
@@ -164,7 +164,7 @@
 
         <div class="table-card">
             <h3 style="font-size:1.15rem; color:var(--primary); margin-bottom:16px;">
-                <i class="fas fa-boxes-packing"></i> Riwayat Distribusi Pesanan (FIFO)
+                <i class="fas fa-boxes-packing"></i> Riwayat Distribusi Pesanan
             </h3>
             @if ($allocations->isEmpty())
                 <p style="color:var(--slate); font-size:0.9rem;">Batch ini belum pernah dialokasikan ke pesanan manapun.</p>
