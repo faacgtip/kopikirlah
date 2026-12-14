@@ -1,4 +1,4 @@
-# KopiKirLah Agroindustri — Laravel + Scala.js (Pemrograman Fungsional)
+# KopiKirLah — Laravel + Scala.js (Pemrograman Fungsional)
 
 Aplikasi web pemesanan & manajemen kopi agroindustri berbasis **Laravel** yang terintegrasi secara nyata dengan **Scala.js (Scala 3.3.4)** untuk komputasi sisi klien menggunakan paradigma **Pemrograman Fungsional (FP)**.
 
