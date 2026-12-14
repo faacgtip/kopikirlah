@@ -162,7 +162,7 @@
             </div>
         </div>
         <div class="footer-bottom">
-            &copy; 2026 KopiKirLah Agroindustri — Framework Laravel &amp; MySQL. Sumber dataset kopi: Barisan Kopi Indonesia.
+            &copy; 2026 KopiKirLah
         </div>
     </div>
 </footer>

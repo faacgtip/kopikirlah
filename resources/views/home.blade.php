@@ -34,7 +34,7 @@
                     <i class="fas fa-award"></i>
                 </div>
                 <div>
-                    <h4 style="font-size:1.05rem; margin-bottom:4px; color:var(--primary);">Standar Mutu Cupping SCAA</h4>
+                    <h4 style="font-size:1.05rem; margin-bottom:4px; color:var(--primary);">Standar Mutu Cupping</h4>
                     <p style="font-size:0.86rem; color:var(--medium-brown);">Grading otomatis Specialty (&ge;85), Premium (&ge;80), dan Komersial dari {{ $totalBatch }} batch terdata.</p>
                 </div>
             </div>
