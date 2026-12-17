@@ -1,0 +1,16 @@
+{
+    "$schema": "https://www.schemastore.org/package.json",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build:scala": "powershell -ExecutionPolicy Bypass -File scalajs/sbt-d.ps1 fastLinkJS",
+        "build:scala:prod": "powershell -ExecutionPolicy Bypass -File scalajs/sbt-d.ps1 fullLinkJS",
+        "build": "npm run build:scala:prod && vite build",
+        "dev": "npm run build:scala && vite"
+    },
+    "devDependencies": {
+        "concurrently": "^8.2.2",
+        "laravel-vite-plugin": "^1.0.5",
+        "vite": "^5.4.11"
+    }
+}

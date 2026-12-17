@@ -1,0 +1,398 @@
+[
+  {
+    "idg_number": "IDG000000001",
+    "product_name": "Kopi Arabika Kintamani Bali",
+    "species": "Arabika",
+    "district": "Kintamani, Bangli",
+    "province": "Bali",
+    "registration_year": 2008,
+    "atlas_status": "Buka ulasan atlas"
+  },
+  {
+    "idg_number": "IDG000000005",
+    "product_name": "Kopi Arabika Gayo",
+    "species": "Arabika",
+    "district": "Aceh Tengah, Bener Meriah, Gayo Lues",
+    "province": "Aceh",
+    "registration_year": 2010,
+    "atlas_status": "Buka ulasan atlas"
+  },
+  {
+    "idg_number": "IDG000000012",
+    "product_name": "Kopi Arabika Flores Bajawa",
+    "species": "Arabika",
+    "district": "Ngada",
+    "province": "Nusa Tenggara Timur",
+    "registration_year": 2012,
+    "atlas_status": "Buka ulasan atlas"
+  },
+  {
+    "idg_number": "IDG000000019",
+    "product_name": "Kopi Arabika Kalosi Enrekang",
+    "species": "Arabika",
+    "district": "Enrekang",
+    "province": "Sulawesi Selatan",
+    "registration_year": 2013,
+    "atlas_status": "Buka ulasan atlas"
+  },
+  {
+    "idg_number": "IDG000000022",
+    "product_name": "Kopi Arabika Java Preanger",
+    "species": "Arabika",
+    "district": "Bandung, Bandung Barat, Garut, Cianjur, Sumedang, Subang",
+    "province": "Jawa Barat",
+    "registration_year": 2013,
+    "atlas_status": "Buka ulasan atlas"
+  },
+  {
+    "idg_number": "IDG000000023",
+    "product_name": "Kopi Arabika Java Ijen-Raung",
+    "species": "Arabika",
+    "district": "Bondowoso, Banyuwangi",
+    "province": "Jawa Timur",
+    "registration_year": 2013,
+    "atlas_status": "Buka ulasan atlas"
+  },
+  {
+    "idg_number": "IDG000000029",
+    "product_name": "Kopi Liberika Rangsang Meranti",
+    "species": "Liberika",
+    "district": "Pulau Rangsang, Kepulauan Meranti",
+    "province": "Riau",
+    "registration_year": 2014,
+    "atlas_status": "Buka ulasan atlas"
+  },
+  {
+    "idg_number": "IDG000000030",
+    "product_name": "Kopi Robusta Lampung Barat",
+    "species": "Robusta",
+    "district": "Lampung Barat",
+    "province": "Lampung",
+    "registration_year": 2014,
+    "atlas_status": "Buka ulasan atlas"
+  },
+  {
+    "idg_number": "IDG000000032",
+    "product_name": "Kopi Arabika Toraja",
+    "species": "Arabika",
+    "district": "Tana Toraja, Toraja Utara",
+    "province": "Sulawesi Selatan",
+    "registration_year": 2014,
+    "atlas_status": "Buka ulasan atlas"
+  },
+  {
+    "idg_number": "IDG000000034",
+    "product_name": "Kopi Arabika Sumatera Simalungun",
+    "species": "Arabika",
+    "district": "Simalungun",
+    "province": "Sumatera Utara",
+    "registration_year": 2015,
+    "atlas_status": "Terdaftar di DJKI"
+  },
+  {
+    "idg_number": "IDG000000036",
+    "product_name": "Kopi Robusta Flores Manggarai",
+    "species": "Robusta",
+    "district": "Manggarai, Manggarai Timur, Manggarai Barat",
+    "province": "Nusa Tenggara Timur",
+    "registration_year": 2015,
+    "atlas_status": "Buka ulasan atlas"
+  },
+  {
+    "idg_number": "IDG000000037",
+    "product_name": "Kopi Liberika Tungkal Komposit",
+    "species": "Liberika",
+    "district": "Tanjung Jabung Barat",
+    "province": "Jambi",
+    "registration_year": 2015,
+    "atlas_status": "Buka ulasan atlas"
+  },
+  {
+    "idg_number": "IDG000000038",
+    "product_name": "Kopi Robusta Semendo",
+    "species": "Robusta",
+    "district": "Muara Enim",
+    "province": "Sumatera Selatan",
+    "registration_year": 2015,
+    "atlas_status": "Buka ulasan atlas"
+  },
+  {
+    "idg_number": "IDG000000042",
+    "product_name": "Kopi Robusta Pinogu",
+    "species": "Robusta",
+    "district": "Bone Bolango",
+    "province": "Gorontalo",
+    "registration_year": 2015,
+    "atlas_status": "Terdaftar di DJKI"
+  },
+  {
+    "idg_number": "IDG000000047",
+    "product_name": "Kopi Arabika Sumatera Mandailing",
+    "species": "Arabika",
+    "district": "Mandailing Natal",
+    "province": "Sumatera Utara",
+    "registration_year": 2016,
+    "atlas_status": "Buka ulasan atlas"
+  },
+  {
+    "idg_number": "IDG000000049",
+    "product_name": "Kopi Robusta Temanggung",
+    "species": "Robusta",
+    "district": "Temanggung",
+    "province": "Jawa Tengah",
+    "registration_year": 2016,
+    "atlas_status": "Buka ulasan atlas"
+  },
+  {
+    "idg_number": "IDG000000050",
+    "product_name": "Kopi Arabika Sindoro-Sumbing",
+    "species": "Arabika",
+    "district": "Temanggung, Wonosobo",
+    "province": "Jawa Tengah",
+    "registration_year": 2016,
+    "atlas_status": "Terdaftar di DJKI"
+  },
+  {
+    "idg_number": "IDG000000055",
+    "product_name": "Kopi Arabika Sumatera Koerintji",
+    "species": "Arabika",
+    "district": "Kerinci, Kota Sungai Penuh",
+    "province": "Jambi",
+    "registration_year": 2017,
+    "atlas_status": "Buka ulasan atlas"
+  },
+  {
+    "idg_number": "IDG000000056",
+    "product_name": "Kopi Robusta Pupuan Tabanan",
+    "species": "Robusta",
+    "district": "Tabanan",
+    "province": "Bali",
+    "registration_year": 2017,
+    "atlas_status": "Terdaftar di DJKI"
+  },
+  {
+    "idg_number": "IDG000000057",
+    "product_name": "Kopi Robusta Tambora",
+    "species": "Robusta",
+    "district": "Dompu, Bima",
+    "province": "Nusa Tenggara Barat",
+    "registration_year": 2017,
+    "atlas_status": "Terdaftar di DJKI"
+  },
+  {
+    "idg_number": "IDG000000059",
+    "product_name": "Kopi Arabika Baliem Wamena",
+    "species": "Arabika",
+    "district": "Jayawijaya",
+    "province": "Papua Pegunungan",
+    "registration_year": 2017,
+    "atlas_status": "Buka ulasan atlas"
+  },
+  {
+    "idg_number": "IDG000000067",
+    "product_name": "Kopi Arabika Flores Manggarai",
+    "species": "Arabika",
+    "district": "Manggarai, Manggarai Timur, Manggarai Barat",
+    "province": "Nusa Tenggara Timur",
+    "registration_year": 2018,
+    "atlas_status": "Buka ulasan atlas"
+  },
+  {
+    "idg_number": "IDG000000068",
+    "product_name": "Kopi Arabika Sipirok",
+    "species": "Arabika",
+    "district": "Tapanuli Selatan",
+    "province": "Sumatera Utara",
+    "registration_year": 2018,
+    "atlas_status": "Terdaftar di DJKI"
+  },
+  {
+    "idg_number": "IDG000000072",
+    "product_name": "Kopi Arabika Minang Solok",
+    "species": "Arabika",
+    "district": "Solok",
+    "province": "Sumatera Barat",
+    "registration_year": 2018,
+    "atlas_status": "Buka ulasan atlas"
+  },
+  {
+    "idg_number": "IDG000000074",
+    "product_name": "Kopi Arabika Tanah Karo",
+    "species": "Arabika",
+    "district": "Karo",
+    "province": "Sumatera Utara",
+    "registration_year": 2018,
+    "atlas_status": "Terdaftar di DJKI"
+  },
+  {
+    "idg_number": "IDG000000076",
+    "product_name": "Kopi Robusta Tanggamus",
+    "species": "Robusta",
+    "district": "Tanggamus",
+    "province": "Lampung",
+    "registration_year": 2019,
+    "atlas_status": "Terdaftar di DJKI"
+  },
+  {
+    "idg_number": "IDG000000078",
+    "product_name": "Kopi Robusta Dairi",
+    "species": "Robusta",
+    "district": "Dairi",
+    "province": "Sumatera Utara",
+    "registration_year": 2018,
+    "atlas_status": "Terdaftar di DJKI"
+  },
+  {
+    "idg_number": "IDG000000084",
+    "product_name": "Kopi Robusta Empat Lawang",
+    "species": "Robusta",
+    "district": "Empat Lawang",
+    "province": "Sumatera Selatan",
+    "registration_year": 2020,
+    "atlas_status": "Terdaftar di DJKI"
+  },
+  {
+    "idg_number": "IDG000000089",
+    "product_name": "Kopi Robusta Rejang Lebong",
+    "species": "Robusta",
+    "district": "Rejang Lebong",
+    "province": "Bengkulu",
+    "registration_year": 2020,
+    "atlas_status": "Terdaftar di DJKI"
+  },
+  {
+    "idg_number": "IDG000000093",
+    "product_name": "Kopi Arabika Bantaeng",
+    "species": "Arabika",
+    "district": "Bantaeng",
+    "province": "Sulawesi Selatan",
+    "registration_year": 2021,
+    "atlas_status": "Buka ulasan atlas"
+  },
+  {
+    "idg_number": "IDG000000094",
+    "product_name": "Kopi Robusta Kepahiang",
+    "species": "Robusta",
+    "district": "Kepahiang",
+    "province": "Bengkulu",
+    "registration_year": 2021,
+    "atlas_status": "Terdaftar di DJKI"
+  },
+  {
+    "idg_number": "IDG000000098",
+    "product_name": "Kopi Arabika Java Sindoro",
+    "species": "Arabika",
+    "district": "Temanggung, Wonosobo",
+    "province": "Jawa Tengah",
+    "registration_year": 2022,
+    "atlas_status": "Terdaftar di DJKI"
+  },
+  {
+    "idg_number": "IDG000000104",
+    "product_name": "Kopi Robusta Pasuruan",
+    "species": "Robusta",
+    "district": "Pasuruan",
+    "province": "Jawa Timur",
+    "registration_year": 2022,
+    "atlas_status": "Terdaftar di DJKI"
+  },
+  {
+    "idg_number": "IDG000000110",
+    "product_name": "Kopi Arabika Arjuno-Welirang",
+    "species": "Arabika",
+    "district": "Malang, Pasuruan, Mojokerto, Batu",
+    "province": "Jawa Timur",
+    "registration_year": 2023,
+    "atlas_status": "Terdaftar di DJKI"
+  },
+  {
+    "idg_number": "IDG000000111",
+    "product_name": "Kopi Robusta Sidikalang",
+    "species": "Robusta",
+    "district": "Dairi",
+    "province": "Sumatera Utara",
+    "registration_year": 2023,
+    "atlas_status": "Terdaftar di DJKI"
+  },
+  {
+    "idg_number": "IDG000000114",
+    "product_name": "Kopi Robusta Konawe",
+    "species": "Robusta",
+    "district": "Konawe",
+    "province": "Sulawesi Tenggara",
+    "registration_year": 2023,
+    "atlas_status": "Terdaftar di DJKI"
+  },
+  {
+    "idg_number": "IDG000000118",
+    "product_name": "Kopi Arabika Pegunungan Bintang",
+    "species": "Arabika",
+    "district": "Pegunungan Bintang",
+    "province": "Papua Pegunungan",
+    "registration_year": 2023,
+    "atlas_status": "Terdaftar di DJKI"
+  },
+  {
+    "idg_number": "IDG000000122",
+    "product_name": "Kopi Robusta Karanganyar",
+    "species": "Robusta",
+    "district": "Karanganyar",
+    "province": "Jawa Tengah",
+    "registration_year": 2023,
+    "atlas_status": "Terdaftar di DJKI"
+  },
+  {
+    "idg_number": "IDG000000125",
+    "product_name": "Kopi Arabika Argopuro",
+    "species": "Arabika",
+    "district": "Jember, Situbondo, Bondowoso, Probolinggo",
+    "province": "Jawa Timur",
+    "registration_year": 2023,
+    "atlas_status": "Terdaftar di DJKI"
+  },
+  {
+    "idg_number": "IDG000000128",
+    "product_name": "Kopi Robusta Buol",
+    "species": "Robusta",
+    "district": "Buol",
+    "province": "Sulawesi Tengah",
+    "registration_year": 2024,
+    "atlas_status": "Terdaftar di DJKI"
+  },
+  {
+    "idg_number": "IDG000000132",
+    "product_name": "Kopi Arabika Mamasa",
+    "species": "Arabika",
+    "district": "Mamasa",
+    "province": "Sulawesi Barat",
+    "registration_year": 2024,
+    "atlas_status": "Terdaftar di DJKI"
+  },
+  {
+    "idg_number": "IDG000000135",
+    "product_name": "Kopi Liberika Kayong Utara",
+    "species": "Liberika",
+    "district": "Kayong Utara",
+    "province": "Kalimantan Barat",
+    "registration_year": 2023,
+    "atlas_status": "Buka ulasan atlas"
+  },
+  {
+    "idg_number": "IDG000000139",
+    "product_name": "Kopi Excelsa Wonosalam Jombang",
+    "species": "Liberika",
+    "district": "Jombang",
+    "province": "Jawa Timur",
+    "registration_year": 2024,
+    "atlas_status": "Buka ulasan atlas"
+  },
+  {
+    "idg_number": "IDG000000140",
+    "product_name": "Kopi Arabika Pulu Pulu Toraja Utara",
+    "species": "Arabika",
+    "district": "Toraja Utara",
+    "province": "Sulawesi Selatan",
+    "registration_year": 2024,
+    "atlas_status": "Terdaftar di DJKI"
+  }
+]

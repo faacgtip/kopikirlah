@@ -1,0 +1,211 @@
+[error] -- [E006] Not Found Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\Exports.scala:48:23 
+[error] 48 |    val products: List[CatalogProduct] = rawProducts.toList.map { p =>
+[error]    |                       ^^^^^^^^^^^^^^
+[error]    |                       Not found: type CatalogProduct
+[error]    |
+[error]    | longer explanation available when compiling with `-explain`
+[error] -- [E006] Not Found Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\Exports.scala:49:6 
+[error] 49 |      CatalogProduct(
+[error]    |      ^^^^^^^^^^^^^^
+[error]    |      Not found: CatalogProduct
+[error]    |
+[error]    | longer explanation available when compiling with `-explain`
+[error] -- [E006] Not Found Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\Exports.scala:72:19 
+[error] 72 |    val criteria = CatalogFilter(
+[error]    |                   ^^^^^^^^^^^^^
+[error]    |                   Not found: CatalogFilter
+[error]    |
+[error]    | longer explanation available when compiling with `-explain`
+[error] -- [E006] Not Found Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\Exports.scala:78:13 
+[error] 78 |      sort = SortOption.fromString(strField(rawCriteria, "sort", "cupping_desc"))
+[error]    |             ^^^^^^^^^^
+[error]    |             Not found: SortOption
+[error]    |
+[error]    | longer explanation available when compiling with `-explain`
+[error] -- [E006] Not Found Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\Exports.scala:81:19 
+[error] 81 |    val filtered = CatalogEngine.filterAndSort(products, criteria)
+[error]    |                   ^^^^^^^^^^^^^
+[error]    |                   Not found: CatalogEngine
+[error]    |
+[error]    | longer explanation available when compiling with `-explain`
+[error] -- [E006] Not Found Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\Exports.scala:112:6 
+[error] 112 |      CartItem(
+[error]     |      ^^^^^^^^
+[error]     |      Not found: CartItem
+[error]     |
+[error]     | longer explanation available when compiling with `-explain`
+[error] -- [E006] Not Found Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\Exports.scala:123:67 
+[error] 123 |        if strField(c, "type").equalsIgnoreCase("percentage") then CouponType.Percentage
+[error]     |                                                                   ^^^^^^^^^^
+[error]     |                                                 Not found: CouponType
+[error]     |
+[error]     | longer explanation available when compiling with `-explain`
+[error] -- [E006] Not Found Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\Exports.scala:124:13 
+[error] 124 |        else CouponType.Flat
+[error]     |             ^^^^^^^^^^
+[error]     |             Not found: CouponType
+[error]     |
+[error]     | longer explanation available when compiling with `-explain`
+[error] -- [E006] Not Found Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\Exports.scala:125:6 
+[error] 125 |      CouponRule(
+[error]     |      ^^^^^^^^^^
+[error]     |      Not found: CouponRule
+[error]     |
+[error]     | longer explanation available when compiling with `-explain`
+[error] -- [E006] Not Found Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\domain\CartCalculator.scala:60:16 
+[error] 60 |    items: List[CartItem],
+[error]    |                ^^^^^^^^
+[error]    |                Not found: type CartItem
+[error]    |
+[error]    | longer explanation available when compiling with `-explain`
+[error] -- [E006] Not Found Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\domain\CartCalculator.scala:62:18 
+[error] 62 |    coupons: List[CouponRule],
+[error]    |                  ^^^^^^^^^^
+[error]    |                  Not found: type CouponRule
+[error]    |
+[error]    | longer explanation available when compiling with `-explain`
+[error] -- [E006] Not Found Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\domain\CartCalculator.scala:64:5 
+[error] 64 |  ): CartSummary =
+[error]    |     ^^^^^^^^^^^
+[error]    |     Not found: type CartSummary
+[error]    |
+[error]    | longer explanation available when compiling with `-explain`
+[error] -- [E006] Not Found Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\domain\CuppingEvaluator.scala:20:20 
+[error] 20 |  ): Either[String, CuppingScores] =
+[error]    |                    ^^^^^^^^^^^^^
+[error]    |                    Not found: type CuppingScores
+[error]    |
+[error]    | longer explanation available when compiling with `-explain`
+[error] -- [E006] Not Found Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\domain\CuppingEvaluator.scala:36:23 
+[error] 36 |  def evaluate(scores: CuppingScores): CuppingEvaluation =
+[error]    |                       ^^^^^^^^^^^^^
+[error]    |                       Not found: type CuppingScores
+[error]    |
+[error]    | longer explanation available when compiling with `-explain`
+[error] -- [E006] Not Found Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\domain\CuppingEvaluator.scala:36:39 
+[error] 36 |  def evaluate(scores: CuppingScores): CuppingEvaluation =
+[error]    |                                       ^^^^^^^^^^^^^^^^^
+[error]    | Not found: type CuppingEvaluation - did you mean CuppingEvaluator.type?
+[error]    |
+[error]    | longer explanation available when compiling with `-explain`
+[error] -- [E007] Type Mismatch Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\Exports.scala:173:24 
+[error] 173 |          total_score = eval.totalScore,
+[error]     |                        ^^^^
+[error]     |Found:    (eval : Nothing)
+[error]     |Required: ?{ totalScore: ? }
+[error]     |Note that implicit conversions were not tried because the result of an implicit conversion
+[error]     |must be more specific than ?{ totalScore: <?> }
+[error]     |
+[error]     | longer explanation available when compiling with `-explain`
+[error] -- [E007] Type Mismatch Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\Exports.scala:174:18 
+[error] 174 |          grade = eval.grade.label,
+[error]     |                  ^^^^
+[error]     |Found:    (eval : Nothing)
+[error]     |Required: ?{ grade: ? }
+[error]     |Note that implicit conversions were not tried because the result of an implicit conversion
+[error]     |must be more specific than ?{ grade: ?{ label: T2 } }
+[error]     |
+[error]     | longer explanation available when compiling with `-explain`
+[error] -- [E007] Type Mismatch Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\Exports.scala:175:26 
+[error] 175 |          standard_note = eval.grade.standardNote,
+[error]     |                          ^^^^
+[error]     |Found:    (eval : Nothing)
+[error]     |Required: ?{ grade: ? }
+[error]     |Note that implicit conversions were not tried because the result of an implicit conversion
+[error]     |must be more specific than ?{ grade: ?{ standardNote: T2 } }
+[error]     |
+[error]     | longer explanation available when compiling with `-explain`
+[error] -- [E007] Type Mismatch Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\Exports.scala:176:32 
+[error] 176 |          strongest_attribute = eval.strongestAttribute,
+[error]     |                                ^^^^
+[error]     |Found:    (eval : Nothing)
+[error]     |Required: ?{ strongestAttribute: ? }
+[error]     |Note that implicit conversions were not tried because the result of an implicit conversion
+[error]     |must be more specific than ?{ strongestAttribute: <?> }
+[error]     |
+[error]     | longer explanation available when compiling with `-explain`
+[error] -- [E006] Not Found Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\domain\CartCalculator.scala:13:20 
+[error] 13 |    remaining: List[CartItem],
+[error]    |                    ^^^^^^^^
+[error]    |                    Not found: type CartItem
+[error]    |
+[error]    | longer explanation available when compiling with `-explain`
+[error] -- [E008] Not Found Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\domain\CartCalculator.scala:20:35 
+[error] 20 |        val qty = math.max(0, item.qty)
+[error]    |                              ^^^^^^^^
+[error]    |                              value qty is not a member of Any
+[error] -- [E008] Not Found Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\domain\CartCalculator.scala:23:30 
+[error] 23 |          accSubtotal + (item.price * qty),
+[error]    |                         ^^^^^^^^^^
+[error]    |                         value price is not a member of Any
+[error] -- [E008] Not Found Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\domain\CartCalculator.scala:24:28 
+[error] 24 |          accWeight + (item.weightGram * qty)
+[error]    |                       ^^^^^^^^^^^^^^^
+[error]    |                       value weightGram is not a member of Any
+[error] -- [E006] Not Found Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\domain\CartCalculator.scala:31:18 
+[error] 31 |    coupons: List[CouponRule]
+[error]    |                  ^^^^^^^^^^
+[error]    |                  Not found: type CouponRule
+[error]    |
+[error]    | longer explanation available when compiling with `-explain`
+[error] -- [E006] Not Found Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\domain\CartCalculator.scala:36:30 
+[error] 36 |      val maybeCoupon: Option[CouponRule] =
+[error]    |                              ^^^^^^^^^^
+[error]    |                              Not found: type CouponRule
+[error]    |
+[error]    | longer explanation available when compiling with `-explain`
+[error] -- [E006] Not Found Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\domain\CartCalculator.scala:47:19 
+[error] 47 |              case CouponType.Percentage => math.round(subtotal * (coupon.value / 100.0))
+[error]    |                   ^^^^^^^^^^
+[error]    |                   Not found: CouponType
+[error]    |
+[error]    | longer explanation available when compiling with `-explain`
+[error] -- [E006] Not Found Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\domain\CartCalculator.scala:48:19 
+[error] 48 |              case CouponType.Flat       => math.round(coupon.value)
+[error]    |                   ^^^^^^^^^^
+[error]    |                   Not found: CouponType
+[error]    |
+[error]    | longer explanation available when compiling with `-explain`
+[error] -- [E006] Not Found Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\domain\CartCalculator.scala:77:4 
+[error] 77 |    CartSummary(
+[error]    |    ^^^^^^^^^^^
+[error]    |    Not found: CartSummary
+[error]    |
+[error]    | longer explanation available when compiling with `-explain`
+[error] -- [E006] Not Found Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\domain\CuppingEvaluator.scala:28:10 
+[error] 28 |    yield CuppingScores(a, f, af, ac, b, ba)
+[error]    |          ^^^^^^^^^^^^^
+[error]    |          Not found: CuppingScores
+[error]    |
+[error]    | longer explanation available when compiling with `-explain`
+[error] -- [E006] Not Found Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\domain\CuppingEvaluator.scala:31:41 
+[error] 31 |  def classifyGrade(totalScore: Double): CoffeeGrade = totalScore match
+[error]    |                                         ^^^^^^^^^^^
+[error]    |                                         Not found: type CoffeeGrade
+[error]    |
+[error]    | longer explanation available when compiling with `-explain`
+[error] -- [E006] Not Found Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\domain\CuppingEvaluator.scala:32:27 
+[error] 32 |    case s if s >= 85.0 => CoffeeGrade.Specialty
+[error]    |                           ^^^^^^^^^^^
+[error]    |                           Not found: CoffeeGrade
+[error]    |
+[error]    | longer explanation available when compiling with `-explain`
+[error] -- [E006] Not Found Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\domain\CuppingEvaluator.scala:33:27 
+[error] 33 |    case s if s >= 80.0 => CoffeeGrade.Premium
+[error]    |                           ^^^^^^^^^^^
+[error]    |                           Not found: CoffeeGrade
+[error]    |
+[error]    | longer explanation available when compiling with `-explain`
+[error] -- [E006] Not Found Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\domain\CuppingEvaluator.scala:34:27 
+[error] 34 |    case _              => CoffeeGrade.Komersial
+[error]    |                           ^^^^^^^^^^^
+[error]    |                           Not found: CoffeeGrade
+[error]    |
+[error]    | longer explanation available when compiling with `-explain`
+[error] -- [E006] Not Found Error: D:\laragon\www\kopikirlah\scalajs\src\main\scala\kopikirlah\domain\CuppingEvaluator.scala:44:4 
+[error] 44 |    CuppingEvaluation(
+[error]    |    ^^^^^^^^^^^^^^^^^
+[error]    |    Not found: CuppingEvaluation - did you mean CuppingEvaluator?
+[error]    |
+[error]    | longer explanation available when compiling with `-explain`
+[error] 34 errors found

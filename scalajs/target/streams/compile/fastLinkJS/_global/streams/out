@@ -1,0 +1,25 @@
+[info] Fast optimizing D:\laragon\www\kopikirlah\scalajs\..\resources\js\scala
+[debug] Linker: Compute reachability: 756639 us
+[debug] Linker: Assemble LinkedClasses: 77605 us
+[debug] Linker: 871477 us
+[debug] Optimizer: Batch mode: true
+[debug] Optimizer: Incremental part: 265776 us
+[debug] Optimizer: Elidable constructors: 7027 us
+[debug] Optimizer: Optimizing 3783 methods.
+[debug] Optimizer: Optimizer part: 939353 us
+[debug] Optimizer: 1231830 us
+[debug] Refiner: Compute reachability: 79836 us
+[debug] Refiner: Assemble LinkedClasses: 10109 us
+[debug] Refiner: 92576 us
+[debug] Module Splitter: Calculate Dependency Info: 2957 us
+[debug] Module Splitter: Analyze Modules: 935 us
+[debug] Module Splitter: Assemble Modules: 9678 us
+[debug] Module Splitter: 16939 us
+[debug] Emitter: Generate Classes: 905626 us
+[debug] Emitter: Write trees: 73825 us
+[debug] Emitter: Class tree cache stats: reused: 0 -- invalidated: 347
+[debug] Emitter: Method tree cache stats: reused: 0 -- invalidated: 1395
+[debug] Emitter: Pre prints: 2083
+[debug] Emitter: 1032757 us
+[debug] BasicBackend: Write result: 73193 us
+[debug] BasicBackend: total modules: 1; re-written: 1
